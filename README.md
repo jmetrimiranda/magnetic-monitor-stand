@@ -66,6 +66,28 @@ About 230–240 g of PETG in total. `assembly/` contains the assembled stand (op
 
 **Tools:** 7 mm wrench (or pliers), Phillips screwdriver, super glue, isopropyl alcohol.
 
+### Cost
+
+A comparable commercial magnetic travel stand sells for **R$ 268.87** on Amazon Brazil (December 2026). This one costs about **R$ 74** in materials, about 27% of that price, a saving of about R$ 195.
+
+The table counts only what goes into one stand: the filament by weight and the hardware by the units used, at December 2026 prices in Brazil.
+
+| Item | Used | Approx. cost |
+|---|:---:|---:|
+| Budget PETG filament (R$ 66.90 per kg) | ≈ 240 g | R$ 16.06 |
+| Ø32 mm pot magnet with M5 countersunk hole | 1 | R$ 43.00 |
+| M4 × 25 hex bolt, stainless | 7 | R$ 7.00 |
+| M4 hex nut, stainless | 4 | R$ 1.20 |
+| M4 nyloc nut, stainless | 3 | R$ 1.50 |
+| M5 × 25 countersunk screw | 1 | R$ 1.00 |
+| M5 hex nut | 1 | R$ 0.30 |
+| Wide M12 washer, zinc-plated steel (Ø44 mm) | 1 | R$ 2.00 |
+| 3M VHB 4910 tape | ≈ 10 cm | R$ 1.20 |
+| Ø8 mm silicone bumpers | 3 | R$ 0.60 |
+| **Total** | | **≈ R$ 73.86** |
+
+Shipping and electricity are not included. Screws, nuts, tape and bumpers are sold in packs, so the first purchase costs more, but most of it is left over for other projects.
+
 ### Print settings (Bambu Studio)
 
 - **Machine:** Bambu Lab A1, 0.4 mm nozzle, textured PEI plate.
@@ -179,6 +201,28 @@ São cerca de 230–240 g de PETG no total. A pasta `assembly/` tem o suporte mo
 | 3 | Pés de silicone adesivos Ø8 mm | pés |
 
 **Ferramentas:** chave 7 mm (ou alicate), chave Phillips, super bonder, álcool isopropílico.
+
+### Custo
+
+Um suporte magnético de viagem comercial equivalente custa **R$ 268,87** na Amazon Brasil (dezembro de 2026). Este sai por cerca de **R$ 74** em material, uns 27% desse preço, uma economia de cerca de R$ 195.
+
+A tabela conta só o que vai em um suporte: o filamento pelo peso e as ferragens pelas unidades usadas, com preços de dezembro de 2026 no Brasil.
+
+| Item | Usado | Custo aprox. |
+|---|:---:|---:|
+| Filamento PETG barato (R$ 66,90 o kg) | ≈ 240 g | R$ 16,06 |
+| Ímã com copo Ø32 mm, furo escareado M5 | 1 | R$ 43,00 |
+| Parafuso M4 × 25 sextavado, inox | 7 | R$ 7,00 |
+| Porca M4 sextavada, inox | 4 | R$ 1,20 |
+| Porca parlock M4, inox | 3 | R$ 1,50 |
+| Parafuso M5 × 25 cabeça chata | 1 | R$ 1,00 |
+| Porca M5 sextavada | 1 | R$ 0,30 |
+| Arruela larga M12 de aço zincado (Ø44 mm) | 1 | R$ 2,00 |
+| Fita 3M VHB 4910 | ≈ 10 cm | R$ 1,20 |
+| Pés de silicone Ø8 mm | 3 | R$ 0,60 |
+| **Total** | | **≈ R$ 73,86** |
+
+Frete e energia não estão incluídos. Parafusos, porcas, fita e pés são vendidos em pacotes, então a primeira compra sai mais cara, mas quase tudo sobra para outros projetos.
 
 ### Configurações de impressão (Bambu Studio)
 
