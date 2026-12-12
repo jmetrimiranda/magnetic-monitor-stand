@@ -1,0 +1,6 @@
+# intermediate build output (render meshes, report, guide panels)
+build/
+__pycache__/
+*.pyc
+# compiled by src/fastrender.py on first run
+*.so
