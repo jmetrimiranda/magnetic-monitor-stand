@@ -8,15 +8,16 @@ A 3D-printable magnetic tripod for portable monitors. The monitor snaps onto a m
 
 ## Demo
 
-| In use | Assembly |
+| In use | Magnet head and lock rings |
 |:---:|:---:|
-| ![Demo GIF](docs/media/demo.gif) | ![Assembly GIF](docs/media/assembly.gif) |
+| ![The printed stand holding a portable monitor, filmed all around](docs/media/demo.gif) | ![Close-up of the magnet head on the monitor and the lock rings](docs/media/closeup.gif) |
+| [MP4 video](docs/media/demo.mp4) | [MP4 video](docs/media/closeup.mp4) |
 
 ## Photos
 
-| | | |
-|:---:|:---:|:---:|
-| ![Photo 1](docs/media/photo-1.jpg) | ![Photo 2](docs/media/photo-2.jpg) | ![Photo 3](docs/media/photo-3.jpg) |
+| | |
+|:---:|:---:|
+| ![The printed stand holding an Arzopa portable monitor](docs/media/photo-1.jpg) | ![Back view: magnet head, lock rings and tripod](docs/media/photo-2.jpg) |
 
 ---
 
